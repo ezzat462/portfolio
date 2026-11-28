@@ -218,8 +218,23 @@
         display: flex; flex-direction: column; gap: 12px;
       }
       .card h3 { font-size: 1.18rem; margin: 0; font-weight: 700; }
-      .card p { margin: 0; color: var(--ink-soft); font-size: 0.96rem; flex: 1; }
+      .card p { margin: 0; color: var(--ink-soft); font-size: 0.96rem; }
       .card .stack { margin-top: 4px; }
+      .card-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+      .card-points li {
+        color: var(--ink-soft); padding-left: 22px; position: relative; font-size: 0.93rem;
+      }
+      .card-points li::before {
+        content: ""; position: absolute; left: 2px; top: 0.52em;
+        width: 7px; height: 7px; border-radius: 2px; background: var(--accent);
+      }
+      .card-points li strong { color: var(--ink); font-weight: 600; }
+      .card-link {
+        display: inline-flex; align-items: center; gap: 8px; font-weight: 600;
+        font-size: 0.95rem; margin-top: auto; padding-top: 6px; min-height: 40px;
+      }
+      .card-link svg { width: 18px; height: 18px; flex: none; }
+      .card-spacer { flex: 1; }
 
       /* ---------- Skills ---------- */
       .skill-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -396,9 +411,33 @@
         <div class="wrap">
           <div class="section-head">
             <h2>More projects</h2>
-            <p>Earlier work across the Node.js and .NET stacks — APIs, access control, and event-driven services.</p>
+            <p>A second full-stack build, plus earlier work across the Node.js and .NET stacks — APIs, access control, and event-driven services.</p>
           </div>
           <div class="cards">
+            <article class="card">
+              <h3>Clinic Booking System</h3>
+              <p>
+                A full-stack clinic booking system where patients find doctors by specialty
+                and book 30-minute slots, and doctors and admins manage appointments from
+                their own dashboards.
+              </p>
+              <ul class="card-points">
+                <li><strong>Doctor verification</strong> — doctors upload their syndicate licence, degree and national ID; an admin reviews and approves them before they appear in listings</li>
+                <li><strong>No double bookings</strong> — 3-level protection: slot validation, a transactional re-check, and database unique constraints</li>
+                <li><strong>Tested</strong> — 46 Jest tests passing, with reviews after completed appointments</li>
+              </ul>
+              <div class="stack">
+                <span class="chip">NestJS</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">Prisma</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">React</span>
+              </div>
+              <a class="card-link" href="https://github.com/ezzat462/Clinic-Booking">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 1.28 1.06.91.57 2.68 0 1.92-.01 1.55-.01 1.08.79 2.33 4.57-1.52 7.85-5.83 7.85-10.91C23.5 5.65 18.35.5 12 .5z"/></svg>
+                View the code on GitHub
+              </a>
+            </article>
             <article class="card">
               <h3>Product Management API</h3>
               <p>
@@ -406,6 +445,7 @@
                 control, plus search, filtering and pagination. Fully documented with Swagger
                 and tested with Jest and Supertest.
               </p>
+              <div class="card-spacer"></div>
               <div class="stack">
                 <span class="chip">Node.js</span>
                 <span class="chip">Express</span>
@@ -421,6 +461,7 @@
                 SQL Server, using Entity Framework Core for data access and a clean,
                 layered structure.
               </p>
+              <div class="card-spacer"></div>
               <div class="stack">
                 <span class="chip">C#</span>
                 <span class="chip">ASP.NET Core</span>
@@ -435,6 +476,7 @@
                 communicating through Apache Kafka events across five topics and running
                 together with Docker Compose.
               </p>
+              <div class="card-spacer"></div>
               <div class="stack">
                 <span class="chip">.NET</span>
                 <span class="chip">Apache Kafka</span>
