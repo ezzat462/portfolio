@@ -274,6 +274,16 @@
   .pp { position:absolute; left:50%; top:50%; width:230px; height:230px; margin:-115px 0 0 -115px; border-radius:50%; object-fit:cover; border:4px solid var(--surface-2); outline:2px solid var(--accent); outline-offset:6px; box-shadow:0 24px 60px rgba(3,8,20,.55); }
   .fchip.f1 { top:12%; left:8%; } .fchip.f2 { bottom:18%; right:4%; } .fchip.f3 { bottom:6%; left:18%; }
   .fchip { color: var(--ink); }
+  .shot { display: block; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .shot img { display: block; width: 100%; height: 300px; object-fit: cover; object-position: top; transition: transform .3s ease; }
+  .shot:hover img { transform: scale(1.02); }
+  .card-shot { margin: -24px -22px 18px; border-radius: 14px 14px 0 0; }
+  .card-shot img { height: 260px; }
+  .card.wide { overflow: hidden; }
+  @media (max-width: 940px) {
+    .shot img { height: 200px; }
+    .card-shot img { height: 180px; }
+  }
 </style>
 </head>
 <body>
@@ -336,6 +346,7 @@
       <p class="section-sub">A complete store, backend and frontend, built and tested end to end.</p>
 
       <div class="featured">
+        <a class="shot" href="https://ecommerce-search-platform.vercel.app" target="_blank" rel="noopener"><img src="store-screenshot.jpg" alt="E-commerce Search Platform homepage"></a>
         <div class="featured-top">
           <span class="tag">FEATURED</span>
           <h3>E-commerce Search Platform</h3>
@@ -372,6 +383,7 @@
 
       <div class="cards">
         <div class="card wide">
+          <a class="shot card-shot" href="https://clinic-booking-ezzat462.vercel.app" target="_blank" rel="noopener"><img src="clinic-screenshot.jpg" alt="Clinic Booking System homepage"></a>
           <h3>Clinic Booking System</h3>
           <p>Patients find doctors by specialty and book 30-minute slots; doctors and admins manage appointments from their own dashboards.</p>
           <ul>
