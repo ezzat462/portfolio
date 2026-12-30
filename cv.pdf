@@ -9,77 +9,61 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 6352 >>
+<< /Length 4659 >>
 stream
-0.07 0.07 0.07 rg BT /F2 20 Tf 36 806 Td (Ezzat Sobhi Ezzat Elmantawi) Tj ET
-0.02 0.31 0.48 rg BT /F2 10.5 Tf 36 789 Td (Full-Stack Developer \(Node.js, NestJS, TypeScript, React\)) Tj ET
-0.07 0.07 0.07 rg BT /F1 8.5 Tf 36 773 Td (Cairo, Egypt | +20 111 456 9212 | ezzatsobhi531@gmail.com | GitHub: github.com/ezzat462 | LinkedIn:) Tj ET
-0.07 0.07 0.07 rg BT /F1 8.5 Tf 36 762.5 Td (linkedin.com/in/ezzat-sobhi | Portfolio: ezzat462.github.io/portfolio) Tj ET
-0.02 0.31 0.48 RG 1.2 w 36 760.0 m 559 760.0 l S
-0.02 0.31 0.48 rg BT /F2 10.5 Tf 36 749.0 Td (PROFESSIONAL SUMMARY) Tj ET
-0.72 0.80 0.84 RG 0.6 w 36 745.0 m 559 745.0 l S
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 735.0 Td (Final-year Computer Science student at Helwan University \(graduating 2027\) and Full-Stack Developer with) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 721.5 Td (Node.js, NestJS, TypeScript and React.) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 708.0 Td (Seeking a full-stack / backend software role where I can ship production systems with a team.) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 694.5 Td (Strongest proof: three live systems built end to end - a client e-commerce store with admin panel and) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 681.0 Td (payments, a search platform, and a clinic booking system.) Tj ET
-0.02 0.31 0.48 RG 1.2 w 36 675.5 m 559 675.5 l S
-0.02 0.31 0.48 rg BT /F2 10.5 Tf 36 664.5 Td (TECHNICAL SKILLS) Tj ET
-0.72 0.80 0.84 RG 0.6 w 36 660.5 m 559 660.5 l S
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 650.5 Td (Backend: Node.js, Express.js, NestJS, TypeScript, JavaScript, REST APIs, OOP, Data Structures,) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 637.0 Td (Algorithms) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 623.5 Td (Frontend & Design: React, Vite, HTML5, CSS3, responsive mobile-first design, website & storefront UI) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 610.0 Td (design, Arabic/English \(RTL/LTR\) interfaces) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 596.5 Td (Databases and ORM: PostgreSQL, Prisma, MongoDB, Mongoose, Redis) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 583.0 Td (Authentication and API: JWT, RBAC, Swagger/OpenAPI) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 569.5 Td (Testing and Tools: Jest, Supertest, Postman, Git, GitHub \(pull requests, code review\), Docker, Vercel,) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 556.0 Td (Railway) Tj ET
-0.02 0.31 0.48 RG 1.2 w 36 550.5 m 559 550.5 l S
-0.02 0.31 0.48 rg BT /F2 10.5 Tf 36 539.5 Td (PROJECTS) Tj ET
-0.72 0.80 0.84 RG 0.6 w 36 535.5 m 559 535.5 l S
-0.07 0.07 0.07 rg BT /F2 9.5 Tf 36 523.5 Td (E-Commerce Search Platform) Tj ET
-0.27 0.27 0.27 rg BT /F2 9 Tf 507 523.5 Td (Nov 2026) Tj ET
-0.27 0.27 0.27 rg BT /F1 8.5 Tf 36 507.5 Td (NestJS, TypeScript, PostgreSQL, Prisma, React, Redis, Docker | github.com/ezzat462/ecommerce-search-platform) Tj ET
-0.27 0.27 0.27 rg BT /F1 8.5 Tf 36 497.0 Td (| Live: ecommerce-search-platform.vercel.app) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 486.5 Td (- PostgreSQL full-text search \(ts_rank\) with trigram typo fallback, relevance ranking,) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 475.0 Td (  filters/sorting/pagination, Redis caching; JWT + RBAC, transactional cart/orders with stock) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 463.5 Td (  decrement, reviews.) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 452.0 Td (- Result: live catalogue of ~100 products and 61 automated tests \(Jest/Supertest\).) Tj ET
-0.07 0.07 0.07 rg BT /F2 9.5 Tf 36 438.5 Td (KOJE Men's Wear - Client E-Commerce Store) Tj ET
-0.27 0.27 0.27 rg BT /F2 9 Tf 507 438.5 Td (Dec 2026) Tj ET
-0.27 0.27 0.27 rg BT /F1 8.5 Tf 36 422.5 Td (React, Vite, TypeScript, NestJS, PostgreSQL, Prisma | Live: koje-store-fullstack.vercel.app | Repo) Tj ET
-0.27 0.27 0.27 rg BT /F1 8.5 Tf 36 412.0 Td (\(private\): github.com/ezzat462/koje-store) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 401.5 Td (- Built end to end for a real client: catalogue with colours/sizes/stock, cart, guest checkout and) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 390.0 Td (  order tracking; full admin panel for order workflow, inventory, shipping configuration and) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 378.5 Td (  reporting.) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 367.0 Td (- Result: live client store processing real orders across 27 governorates, with cash-on-delivery plus) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 355.5 Td (  deposit and prepaid transfer validated server-side against uploaded receipts.) Tj ET
-0.07 0.07 0.07 rg BT /F2 9.5 Tf 36 342.0 Td (Clinic Booking System) Tj ET
-0.27 0.27 0.27 rg BT /F2 9 Tf 507 342.0 Td (Nov 2026) Tj ET
-0.27 0.27 0.27 rg BT /F1 8.5 Tf 36 326.0 Td (NestJS, TypeScript, PostgreSQL, Prisma, React, Docker | github.com/ezzat462/Clinic-Booking | Live: clinic-) Tj ET
-0.27 0.27 0.27 rg BT /F1 8.5 Tf 36 315.5 Td (booking-ezzat462.vercel.app) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 305.0 Td (- Three roles \(admin, doctor, patient\), weekly schedules, 30-minute slots with 3-level double-booking) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 293.5 Td (  protection, doctor verification with admin approval, role dashboards.) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 282.0 Td (- Result: live system with 46 automated tests covering booking and auth flows.) Tj ET
-0.07 0.07 0.07 rg BT /F2 9.5 Tf 36 268.5 Td (Additional storefronts) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 252.5 Td (- VELMARA and ORO Fashion - two clothing storefronts designed and built mobile-first:) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 241.0 Td (  ezzat462.github.io/portfolio/velmara - ezzat462.github.io/portfolio/oro. Result: both live and) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 40 229.5 Td (  responsive across mobile, tablet and desktop.) Tj ET
-0.02 0.31 0.48 RG 1.2 w 36 226.0 m 559 226.0 l S
-0.02 0.31 0.48 rg BT /F2 10.5 Tf 36 215.0 Td (EDUCATION) Tj ET
-0.72 0.80 0.84 RG 0.6 w 36 211.0 m 559 211.0 l S
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 201.0 Td (Bachelor of Computer Science - Helwan University, Faculty of Computers and Artificial Intelligence.) Tj ET
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 187.5 Td (Expected graduation 2027.    2023 - 2027) Tj ET
-0.02 0.31 0.48 RG 1.2 w 36 182.0 m 559 182.0 l S
-0.02 0.31 0.48 rg BT /F2 10.5 Tf 36 171.0 Td (ADDITIONAL INFORMATION) Tj ET
-0.72 0.80 0.84 RG 0.6 w 36 167.0 m 559 167.0 l S
-0.07 0.07 0.07 rg BT /F1 9 Tf 36 157.0 Td (Languages: Arabic \(Native\), English \(B2\).  |  Military status: Deferred.) Tj ET
+BT /F2 18 Tf 36 800 Td (Ezzat Sobhi Ezzat Elmantawi) Tj ET
+BT /F2 11 Tf 36 772 Td (Full-Stack Developer \(Node.js, NestJS, TypeScript, React\)) Tj ET
+BT /F1 9 Tf 36 755 Td (Cairo, Egypt | +20 111 456 9212 | ezzatsobhi531@gmail.com) Tj ET
+BT /F1 8.5 Tf 36 741 Td (GitHub: github.com/ezzat462 | LinkedIn: linkedin.com/in/ezzat-sobhi | Portfolio: ezzat462.github.io/portfolio) Tj ET
+BT /F2 11 Tf 36 722 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9 Tf 36 705 Td (Final-year Computer Science student at Helwan University \(graduating 2027\) and Full-Stack Developer with Node.js,) Tj ET
+BT /F1 9 Tf 36 691 Td (NestJS, TypeScript and React.) Tj ET
+BT /F1 9 Tf 36 677 Td (Seeking a full-stack / backend software role where I can ship production systems with a team.) Tj ET
+BT /F1 9 Tf 36 663 Td (Strongest proof: three live systems built end to end - a client e-commerce store with admin panel and payments, a) Tj ET
+BT /F1 9 Tf 36 649 Td (search platform, and a clinic booking system.) Tj ET
+BT /F2 11 Tf 36 629 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9 Tf 36 612 Td (Backend: Node.js, Express.js, NestJS, TypeScript, JavaScript, REST APIs, OOP, Data Structures, Algorithms) Tj ET
+BT /F1 9 Tf 36 598 Td (Frontend & Design: React, Vite, HTML5, CSS3, responsive mobile-first design, website & storefront UI design,) Tj ET
+BT /F1 9 Tf 36 584 Td (Arabic/English \(RTL/LTR\) interfaces) Tj ET
+BT /F1 9 Tf 36 570 Td (Databases and ORM: PostgreSQL, Prisma, MongoDB, Mongoose, Redis) Tj ET
+BT /F1 9 Tf 36 556 Td (Authentication and API: JWT, RBAC, Swagger/OpenAPI) Tj ET
+BT /F1 9 Tf 36 542 Td (Testing and Tools: Jest, Supertest, Postman, Git, GitHub \(pull requests, code review\), Docker, Vercel, Railway) Tj ET
+BT /F2 11 Tf 36 522 Td (PROJECTS) Tj ET
+BT /F2 10 Tf 36 505 Td (E-Commerce Search Platform - Nov 2026) Tj ET
+BT /F1 8 Tf 36 490 Td (NestJS, TypeScript, PostgreSQL, Prisma, React, Redis, Docker | github.com/ezzat462/ecommerce-search-platform | Live: ecommerce-) Tj ET
+BT /F1 8 Tf 36 477 Td (search-platform.vercel.app) Tj ET
+BT /F1 9 Tf 36 465 Td (- PostgreSQL full-text search \(ts_rank\) with trigram typo fallback, relevance ranking, filters/sorting/pagination,) Tj ET
+BT /F1 9 Tf 36 451 Td (Redis caching; JWT + RBAC, transactional cart/orders with stock decrement, reviews.) Tj ET
+BT /F1 9 Tf 36 437 Td (- Result: live catalogue of ~100 products and 61 automated tests \(Jest/Supertest\).) Tj ET
+BT /F2 10 Tf 36 423 Td (KOJE Men's Wear - Client E-Commerce Store - Dec 2026) Tj ET
+BT /F1 8 Tf 36 408 Td (React, Vite, TypeScript, NestJS, PostgreSQL, Prisma | Live: koje-store-fullstack.vercel.app | Repo \(private\):) Tj ET
+BT /F1 8 Tf 36 395 Td (github.com/ezzat462/koje-store) Tj ET
+BT /F1 9 Tf 36 383 Td (- Built end to end for a real client around a full admin panel: order workflow, inventory/stock control, product) Tj ET
+BT /F1 9 Tf 36 369 Td (management, shipping configuration, reports and instant order alerts; storefront with catalogue) Tj ET
+BT /F1 9 Tf 36 355 Td (\(colours/sizes/stock\), cart, guest checkout and order tracking.) Tj ET
+BT /F1 9 Tf 36 341 Td (- Result: live client store processing real orders across 27 governorates, with cash-on-delivery plus deposit and) Tj ET
+BT /F1 9 Tf 36 327 Td (prepaid transfer validated server-side against uploaded receipts.) Tj ET
+BT /F2 10 Tf 36 313 Td (Clinic Booking System - Nov 2026) Tj ET
+BT /F1 8 Tf 36 298 Td (NestJS, TypeScript, PostgreSQL, Prisma, React, Docker | github.com/ezzat462/Clinic-Booking | Live: clinic-booking-) Tj ET
+BT /F1 8 Tf 36 285 Td (ezzat462.vercel.app) Tj ET
+BT /F1 9 Tf 36 273 Td (- Three roles \(admin, doctor, patient\), weekly schedules, 30-minute slots with 3-level double-booking protection,) Tj ET
+BT /F1 9 Tf 36 259 Td (doctor verification with admin approval, role dashboards.) Tj ET
+BT /F1 9 Tf 36 245 Td (- Result: live system with 46 automated tests covering booking and auth flows.) Tj ET
+BT /F2 10 Tf 36 231 Td (Additional storefronts) Tj ET
+BT /F1 9 Tf 36 215 Td (- VELMARA and ORO Fashion - two clothing storefronts designed and built mobile-first:) Tj ET
+BT /F1 9 Tf 36 202 Td (ezzat462.github.io/portfolio/velmara/ - ezzat462.github.io/portfolio/oro/. Result: both live and responsive across) Tj ET
+BT /F1 9 Tf 36 188 Td (mobile, tablet and desktop.) Tj ET
+BT /F2 11 Tf 36 168 Td (EDUCATION) Tj ET
+BT /F1 9 Tf 36 151 Td (Bachelor of Computer Science - Helwan University, Faculty of Computers and Artificial Intelligence. Expected) Tj ET
+BT /F1 9 Tf 36 137 Td (graduation 2027. \(2023 - 2027\)) Tj ET
+BT /F2 11 Tf 36 117 Td (ADDITIONAL INFORMATION) Tj ET
+BT /F1 9 Tf 36 100 Td (Languages: Arabic \(Native\), English \(B2\). | Military status: Deferred.) Tj ET
 endstream
 endobj
 xref
@@ -89,10 +73,9 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000000348 00000 n 
-0000000450 00000 n 
-trailer
-<< /Size 7 /Root 1 0 R >>
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
 startxref
-6854
+5107
 %%EOF
